@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "YandexAdapter", targets: ["YandexAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/yandexmobile/yandex-ads-sdk-ios", exact: "8.7.1"),
+    .package(url: "https://github.com/yandexmobile/yandex-ads-sdk-ios", exact: "8.8.0"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.2.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "YandexAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/yandex-adapter/5.18.0/ISYandexAdapter5.18.0.zip",
-      checksum: "b57d31d63ca0bc16740ab9b848a810b9e6ca7c3bde00545b429317cdffc31887"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/yandex-adapter/5.19.0/ISYandexAdapter5.19.0.zip",
+      checksum: "24ac5fa216a2371f4f00166e13944668a9acd4f92e16883754ecc8d1befc2376"
     )
   ]
 )
